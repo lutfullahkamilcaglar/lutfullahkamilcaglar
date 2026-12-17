@@ -4,7 +4,7 @@
   <img alt="Kamil Çağlar — Software Engineer · iOS · Warsaw, Poland" src="assets/banner-light.svg" width="100%">
 </picture>
 
-I'm a software engineer based in Warsaw, specializing in iOS. At **[OLX](https://www.olx.pl)**, I build and ship production features across native iOS and Flutter.
+I'm a software engineer based in Warsaw, specializing in iOS. I build and ship production features for a large-scale marketplace app, across native iOS and Flutter.
 
 My work spans UI, modular architecture, API integration and release delivery. Alongside my professional work, I develop independent mobile products, with a focus on useful features and maintainable software.
 
@@ -12,7 +12,7 @@ My work spans UI, modular architecture, API integration and release delivery. Al
 
 ---
 
-## At OLX
+## Professional experience
 
 - Develop features in **Swift**, **SwiftUI** and **UIKit**, using **The Composable Architecture (TCA)** and modules organized with **Swift Package Manager**.
 - Connect native iOS and **Flutter / Dart** modules through **Pigeon**, working with cross-platform engineers.
